@@ -1,5 +1,6 @@
 # PR Response Doc — CineLog Watchlist Feature
 
+[screenshot](https://drive.google.com/file/d/1lsqUe1CjmYUJHXEUTj9bMVIV5nyva5Ac/view?usp=sharing) 
 ## AI Usage
 **Codebase orientation (primary use).** Before reading the review comments, I
 used an AI assistant to orient myself in an unfamiliar codebase. I had it
